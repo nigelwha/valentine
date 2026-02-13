@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ Главный файл ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #0a0a0a;
+            color: #00ff41;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #ff69b4;
+            text-shadow: 0 0 15px #ff1493;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            animation: glitch 3s infinite;
+        }
+        
+        .video-frame {
+            border: 4px solid #00ff41;
+            padding: 10px;
+            background: black;
+            margin: 20px 0;
+            box-shadow: 0 0 30px rgba(0,255,65,0.5);
+            border-radius: 8px;
+        }
+        
+        video {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border: 2px solid #00cc33;
+        }
+        
+        .message {
+            font-size: 1.5em;
+            line-height: 1.6;
+            margin: 30px 0;
+            border-left: 4px solid #ff69b4;
+            padding-left: 20px;
+            text-align: left;
+            background: rgba(0, 255, 65, 0.05);
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .ascii-heart {
+            color: #ff1493;
+            font-size: 1.2em;
+            margin: 30px 0;
+            white-space: pre;
+            text-shadow: 0 0 10px #ff1493;
+            animation: pulse 2s infinite;
+        }
+        
+        .back-link {
+            color: #00ff41;
+            text-decoration: none;
+            border: 2px solid #00ff41;
+            padding: 10px 25px;
+            transition: 0.3s;
+            display: inline-block;
+            margin-top: 30px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        
+        .back-link:hover {
+            background: #00ff41;
+            color: black;
+            box-shadow: 0 0 20px #00ff41;
+        }
+        
+        @keyframes glitch {
+            0%, 100% { transform: none; opacity: 1; }
+            92% { transform: skew(2deg, 1deg); }
+            94% { transform: skew(-3deg, -2deg); color: #ff00ff; }
+            96% { transform: skew(5deg, 3deg); color: cyan; }
+            98% { transform: skew(-2deg, 0deg); }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; text-shadow: 0 0 20px #ff1493; }
+        }
+        
+        /* Для мобильных */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            .message {
+                font-size: 1.2em;
+                padding: 15px;
+            }
+            .ascii-heart {
+                font-size: 0.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚡️ ФАЙЛ РАСПЕЧАТАН ⚡️</h1>
+        
+        <div class="video-frame">
+            <!-- ВИДЕО ИГРАЕТ АВТОМАТИЧЕСКИ И ПО КРУГУ -->
+            <video width="100%" autoplay loop muted playsinline>
+                <source src="assets/valentine-video.mp4" type="video/mp4">
+                Твой браузер не поддерживает видео :(
+            </video>
+        </div>
+        
+        <div class="message">
+            Привет, моя самая лучшая девушка!<br><br>
+            Я взломал эту систему, чтобы сказать тебе:<br>
+            Я безумно рад что встретил тебя <br>
+            и смог подобрать пароль к твоему сердцу.<br><br>
+            С Днём Святого Валентина! ❤️
+        </div>
+        
+        <div class="ascii-heart">
+    ╔═══╗─────────────╔╗───╔╗────╔╗
+    ║╔═╗║────────────╔╝╚╗──║║────║║
+    ║║─╚╬══╦═╗╔══╦═╦═╩╗╔╬╗╔╣║╔╦══╣║╔╗
+    ║║─╔╣╔╗║╔╗╣╔╗║╔╣╔╗║║║║║║║╚╝╣╔╗║╚╝╝
+    ║╚═╝║╚╝║║║║╚╝║║║╔╗║╚╣╚╝║║╔╗╣╔╗║╔╗╗
+    ╚═══╩══╩╝╚╩═╗╠╝╚╝╚╝─╚══╩╝╚╩╝╚╩╝╚╝
+    ────────╔═╝║
+    ────────╚══╝
+        </div>
+        
+        <a href="index.html" class="back-link">« ВЕРНУТЬСЯ В ТЕРМИНАЛ</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+/* Хакерская тема — Matrix-style */
+body {
+    margin: 0;
+    padding: 0;
+    background: #0c0c0c;
+    font-family: 'Courier New', monospace;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #00ff41;
+}
+
+.terminal {
+    width: 800px;
+    max-width: 95%;
+    background: #0a0a0a;
+    border: 2px solid #00ff41;
+    border-radius: 8px;
+    box-shadow: 0 0 30px rgba(0, 255, 65, 0.3);
+}
+
+.terminal-header {
+    background: #1a1a1a;
+    padding: 8px 15px;
+    border-bottom: 1px solid #00ff41;
+    display: flex;
+    justify-content: space-between;
+    color: #00cc33;
+}
+
+.terminal-title {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.terminal-buttons {
+    color: #ff4444;
+}
+
+.terminal-content {
+    padding: 25px;
+    min-height: 300px;
+    font-size: 18px;
+    line-height: 1.8;
+    text-shadow: 0 0 5px #00ff41;
+}
+
+.line {
+    margin: 8px 0;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.cursor {
+    animation: blink 1s infinite;
+    color: #00ff41;
+    font-weight: bold;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+.hidden-button {
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+.hidden-button.show {
+    opacity: 1;
+}
+
+.glitch-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background: black;
+    color: #00ff41;
+    border: 2px solid #00ff41;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 3px;
+    transition: all 0.3s;
+    animation: glitch 2s infinite;
+}
+
+.glitch-button:hover {
+    background: #00ff41;
+    color: black;
+    box-shadow: 0 0 20px #00ff41;
+}
+
+@keyframes glitch {
+    0%, 100% { transform: none; opacity: 1; }
+    92% { transform: skew(2deg, 1deg); }
+    94% { transform: skew(-3deg, -2deg); color: #ff00ff; }
+    96% { transform: skew(5deg, 3deg); color: cyan; }
+    98% { transform: skew(-2deg, 0deg); }
+}
+
+/* Для мобильных */
+@media (max-width: 600px) {
+    .terminal-content {
+        font-size: 14px;
+        padding: 15px;
+    }
+}
